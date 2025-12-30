@@ -29,9 +29,7 @@ deno task start
    - Compares the results
    - Shows differences (hashes only in one API vs both)
    - Uses the oldest timestamp from the current batch as the filter for the next batch
-3. Stops after 100 iterations (equivalent to processing ~100,000 records) or when both APIs return empty results
-
-**Note:** This uses timestamp-based pagination instead of `skip` because TheGraph API has a limit of 5000 for the `skip` parameter.
+3. Stops after 100 iterations 
 
 ## Output
 
